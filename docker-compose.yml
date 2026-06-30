@@ -1,0 +1,29 @@
+version: "3"
+
+services:
+  database:
+    image: mysql:8.0
+    container_name: mysql-manymany-mapping-db
+    environment:
+      MYSQL_ROOT_PASSWORD: Karthi@123
+      MYSQL_DATABASE: mymappingdb
+
+    ports:
+      - "4406:3306"
+
+    healthcheck:
+      test: [ "CMD", "mysqladmin", "ping", "-h", "localhost", "-pKarthi@123" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    image: kartheektheprince/many-many-mapping:v1
+    container_name: many-many-mapping-app
+    depends_on:
+      database:
+        condition: service_healthy
+    ports:
+      - "8082:8082"
+
+
