@@ -21,7 +21,7 @@ public class Customer{
     private Integer custId;
     private String custName;
     private String custEmail;
-    private Integer custPhno;
+    private Long custPhno;
     private String custLocation;
     private boolean isActive;
 

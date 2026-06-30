@@ -29,7 +29,7 @@
     <properties>
         <java.version>21</java.version>
         <sonar.host.url>http://localhost:9000/</sonar.host.url>
-        <sonar.login>squ_97c96696a841df633901ba9291c0e2b814084bae</sonar.login>
+        <sonar.login>squ_df5242fd386369212868ec39589ae48de5b877d5</sonar.login>
     </properties>
     <dependencies>
         <dependency>
